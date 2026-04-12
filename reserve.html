@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve | Trattoria SOLE</title>
+  <meta name="description" content="Trattoria SOLEのWeb予約ページ。記念日や特別な日のお食事に、ぜひ当店をご利用ください。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-white">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-logo"><a href="index.html">Trattoria SOLE</a></div>
+    
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="wine.html" class="nav-link">Wine</a></li>
+        <li><a href="reserve.html" class="nav-link">Reserve</a></li>
+      </ul>
+    </nav>
+    
+    <button class="hamburger" aria-label="Menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </header>
+
+  <!-- Page Header -->
+  <div class="page-header" style="background-image: url('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1920&q=80');">
+    <div class="page-header-content fade-in">
+      <h1 class="page-title">Reserve</h1>
+      <p class="page-subtitle">ご予約</p>
+    </div>
+  </div>
+
+  <section class="section reserve-section" style="padding-top: 2rem;">
+    <div class="container">
+      
+      <div class="reserve-container fade-in">
+        <h2 class="en-title">Web Reservation</h2>
+        <h3 class="section-title">オンライン予約</h3>
+
+        <div class="reserve-form-wrapper">
+          <form id="reserveForm" class="reserve-form">
+            <div class="form-row">
+              <div class="form-group half">
+                <label for="resDate" class="form-label">ご希望日<span class="req">必須</span></label>
+                <input type="date" id="resDate" class="form-input" min="2026-04-12">
+                <div id="resDateError" class="form-error"></div>
+              </div>
+              
+              <div class="form-group half">
+                <label for="resTime" class="form-label">ご希望時間<span class="req">必須</span></label>
+                <select id="resTime" class="form-select">
+                  <option value="">選択してください</option>
+                  <optgroup label="ランチ (11:30 - 14:00)">
+                    <option value="11:30">11:30</option>
+                    <option value="12:00">12:00</option>
+                    <option value="12:30">12:30</option>
+                    <option value="13:00">13:00</option>
+                  </optgroup>
+                  <optgroup label="ディナー (17:30 - 22:00)">
+                    <option value="17:30">17:30</option>
+                    <option value="18:00">18:00</option>
+                    <option value="18:30">18:30</option>
+                    <option value="19:00">19:00</option>
+                    <option value="19:30">19:30</option>
+                    <option value="20:00">20:00</option>
+                  </optgroup>
+                </select>
+                <div id="resTimeError" class="form-error"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="resGuests" class="form-label">人数<span class="req">必須</span></label>
+              <select id="resGuests" class="form-select">
+                <option value="">選択してください</option>
+                <option value="1">1名</option>
+                <option value="2">2名</option>
+                <option value="3">3名</option>
+                <option value="4">4名</option>
+                <option value="5">5名</option>
+                <option value="6">6名</option>
+                <option value="7">7名</option>
+                <option value="8">8名</option>
+              </select>
+              <div id="resGuestsError" class="form-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="resCourse" class="form-label">コースの選択<span class="req">必須</span></label>
+              <select id="resCourse" class="form-select">
+                <option value="alacarte">アラカルト (席のみ予約)</option>
+                <option value="lunch">ランチコース / Pranzo (¥3,800)</option>
+                <option value="dinner">ディナーコース / Cena (¥8,500)</option>
+                <option value="anniversary">記念日コース / Anniversario (¥12,000)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="resName" class="form-label">お名前<span class="req">必須</span></label>
+              <input type="text" id="resName" class="form-input" placeholder="例) 山田 太郎">
+              <div id="resNameError" class="form-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="resPhone" class="form-label">お電話番号<span class="req">必須</span></label>
+              <input type="tel" id="resPhone" class="form-input" placeholder="例) 09012345678">
+              <div id="resPhoneError" class="form-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="resEmail" class="form-label">メールアドレス<span class="req">必須</span></label>
+              <input type="email" id="resEmail" class="form-input" placeholder="例) info@example.com">
+              <div id="resEmailError" class="form-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="resMessage" class="form-label">アレルギー・ご要望など</label>
+              <textarea id="resMessage" class="form-textarea" rows="4" placeholder="アレルギーや苦手な食材、サプライズのご希望などがあればご記入ください。"></textarea>
+            </div>
+
+            <div class="text-center" style="margin-top: 3rem;">
+              <button type="submit" class="btn btn-gold" style="width: 100%; max-width: 300px;">予約内容を送信する</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Information Areas -->
+      <div class="info-container fade-in">
+        
+        <div class="info-box">
+          <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+          <h4>お電話でのご予約・お問い合わせ</h4>
+          <p class="phone-number">03-XXXX-XXXX</p>
+          <p>営業時間内（11:30-14:00 / 17:30-22:00）</p>
+          <p>※定休日：水曜日</p>
+        </div>
+
+        <div class="info-box">
+          <div class="info-icon"><i class="fas fa-exclamation-circle"></i></div>
+          <h4>キャンセルポリシー</h4>
+          <p>ご予約のキャンセル・人数変更につきましては、以下の通りキャンセル料を頂戴いたします。</p>
+          <ul class="cancel-list">
+            <li>前日：コース料金の50%</li>
+            <li>当日：コース料金の100%</li>
+          </ul>
+          <p class="small-text">※アラカルトご予約の場合、お一人様につきランチ2,000円、ディナー5,000円を申し受けます。</p>
+        </div>
+
+      </div>
+
+      <!-- Access Area -->
+      <div class="access-container fade-in">
+        <h3 class="section-title">Access</h3>
+        <div class="access-flex">
+          <div class="access-map">
+            <!-- Google Maps Placeholder, replaced with styling -->
+            <div class="map-placeholder">
+              <p>Google Maps表示エリア</p>
+            </div>
+          </div>
+          <div class="access-info">
+            <h4>Trattoria SOLE</h4>
+            <p>〒151-0066<br>東京都渋谷区西原X-X-X</p>
+            <p><strong>アクセス：</strong><br>代々木上原駅 東口より徒歩3分</p>
+            <p><strong>営業時間：</strong><br>ランチ 11:30 - 14:00 (L.O. 13:30)<br>ディナー 17:30 - 22:00 (L.O. 21:00)</p>
+            <p><strong>定休日：</strong>水曜日</p>
+            <p>※駐車場はございません。お近くのコインパーキングをご利用ください。</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">Trattoria SOLE</div>
+      <div class="footer-info">
+        〒151-0066 東京都渋谷区西原X-X-X<br>
+        TEL: 03-XXXX-XXXX<br>
+        LUNCH: 11:30 - 14:00<br>
+        DINNER: 17:30 - 22:00
+      </div>
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="wine.html">Wine</a></li>
+        <li><a href="reserve.html">Reserve</a></li>
+      </ul>
+      <p class="footer-copy">&copy; 2026 Trattoria SOLE. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
