@@ -1,269 +1,132 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Menu | Trattoria SOLE</title>
-  <meta name="description" content="Trattoria SOLEのメニュー一覧。アラカルトからコース料理まで本場イタリアンの味をご提供します。">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Trattoria SOLE</title>
+    <meta name="description" content="Trattoria SOLEのメニュー。本場イタリアの味をベースにした、四季折々の食材を活かしたこだわりのイタリアンをお楽しみください。">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header>
+        <div class="logo">
+            <a href="index.html">Trattoria SOLE</a>
+            <p>代々木上原の本格イタリアン</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Top</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="wine.html">Wine</a></li>
+                <li><a href="reserve.html">Reserve</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- Header -->
-  <header class="header">
-    <div class="header-logo"><a href="index.html">Trattoria SOLE</a></div>
+    <main>
+        <div class="page-header">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=2000&auto=format&fit=crop" alt="Menu Header">
+            <h1>Menu</h1>
+        </div>
+
+        <section class="bg-beige">
+            <div class="section-title">
+                <h2>A la carte</h2>
+                <p>アラカルト</p>
+            </div>
+
+            <div class="menu-category">
+                <h3>Antipasto <span>前菜</span></h3>
+                <div class="menu-item"><span class="name">カプレーゼ</span><span class="price">¥1,200</span></div>
+                <div class="menu-item"><span class="name">生ハムとルッコラ</span><span class="price">¥1,500</span></div>
+                <div class="menu-item"><span class="name">カルパッチョ</span><span class="price">¥1,800</span></div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Pasta <span>パスタ</span></h3>
+                <div class="menu-item"><span class="name">自家製タリアテッレ ボロネーゼ</span><span class="price">¥1,600</span></div>
+                <div class="menu-item"><span class="name">ボンゴレビアンコ</span><span class="price">¥1,800</span></div>
+                <div class="menu-item"><span class="name">トリュフのカルボナーラ</span><span class="price">¥2,200</span></div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Secondo <span>メイン</span></h3>
+                <div class="menu-item"><span class="name">仔牛のミラノ風カツレツ</span><span class="price">¥2,800</span></div>
+                <div class="menu-item"><span class="name">鮮魚のアクアパッツァ</span><span class="price">¥2,600</span></div>
+                <div class="menu-item"><span class="name">和牛のタリアータ</span><span class="price">¥3,500</span></div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Dolce <span>ドルチェ</span></h3>
+                <div class="menu-item"><span class="name">ティラミス</span><span class="price">¥800</span></div>
+                <div class="menu-item"><span class="name">パンナコッタ</span><span class="price">¥700</span></div>
+                <div class="menu-item"><span class="name">季節のジェラート</span><span class="price">¥600</span></div>
+            </div>
+        </section>
+
+        <section class="bg-white">
+            <div class="section-title">
+                <h2>Course</h2>
+                <p>コース料理</p>
+            </div>
+            
+            <div class="courses-section">
+                <div class="course-box">
+                    <h4>ランチコース</h4>
+                    <div class="course-price">¥3,800</div>
+                    <div class="course-content">
+                        前菜盛り合わせ<br>
+                        本日のパスタ<br>
+                        特製ドルチェ<br>
+                        食後のカフェ
+                    </div>
+                </div>
+
+                <div class="course-box">
+                    <h4>ディナーコース</h4>
+                    <div class="course-price">¥8,500</div>
+                    <div class="course-content">
+                        冷前菜<br>
+                        温前菜<br>
+                        シェフ渾身の自家製パスタ<br>
+                        厳選メインディッシュ<br>
+                        季節のドルチェ<br>
+                        食後のカフェ・小菓子
+                    </div>
+                </div>
+
+                <div class="course-box">
+                    <h4>記念日コース</h4>
+                    <div class="course-price">¥12,000</div>
+                    <div class="course-content">
+                        乾杯スプマンテ<br>
+                        プレミアム冷前菜<br>
+                        温前菜<br>
+                        特選食材の自家製パスタ<br>
+                        黒毛和牛のメインディッシュ<br>
+                        アニバーサリー特製ドルチェ（メッセージプレート付き）<br>
+                        食後のカフェ・小菓子
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="reserve.html" class="btn-reserve-fixed" style="position: static; display: inline-block;">コースを予約する</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="footer-logo">Trattoria SOLE</h2>
+            <p>〒151-0066 東京都渋谷区西原X-X-X</p>
+            <p>TEL: 03-XXXX-XXXX</p>
+            <p style="margin-top: 1rem;">Lunch 11:30 - 14:00 (L.O. 13:30)<br>Dinner 17:30 - 22:00 (L.O. 21:00)<br>Close: Monday</p>
+        </div>
+        <p class="copy">&copy; 2026 Trattoria SOLE. All Rights Reserved.</p>
+    </footer>
+
+    <a href="reserve.html" class="btn-reserve-fixed">ご予約はこちら</a>
     
-    <nav class="nav">
-      <ul class="nav-list">
-        <li><a href="index.html" class="nav-link">Home</a></li>
-        <li><a href="menu.html" class="nav-link">Menu</a></li>
-        <li><a href="wine.html" class="nav-link">Wine</a></li>
-        <li><a href="reserve.html" class="nav-link">Reserve</a></li>
-      </ul>
-    </nav>
-    
-    <button class="hamburger" aria-label="Menu">
-      <span class="hamburger-line"></span>
-      <span class="hamburger-line"></span>
-      <span class="hamburger-line"></span>
-    </button>
-  </header>
-
-  <!-- Page Header -->
-  <div class="page-header" style="background-image: url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1920&q=80');">
-    <div class="page-header-content fade-in">
-      <h1 class="page-title">Menu</h1>
-      <p class="page-subtitle">メニュー</p>
-    </div>
-  </div>
-
-  <!-- A La Carte Menu -->
-  <section class="section menu-section">
-    <div class="container">
-      <div class="menu-intro text-center fade-in">
-        <p>厳選された食材を生かした、シェフ渾身のアラカルトメニュー。ワインと合わせてお楽しみください。</p>
-      </div>
-
-      <div class="menu-category fade-in">
-        <div class="menu-category-header">
-          <h2 class="en-title">Antipasto</h2>
-          <h3 class="section-title">前菜</h3>
-        </div>
-        <div class="menu-list">
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">水牛モッツァレラのカプレーゼ</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥1,200</span>
-            </div>
-          </div>
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">パルマ産生ハムとルッコラのサラダ</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥1,500</span>
-            </div>
-          </div>
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">鮮魚のカルパッチョ 柑橘の香り</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥1,800</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="menu-category fade-in">
-        <div class="menu-category-header">
-          <h2 class="en-title">Pasta</h2>
-          <h3 class="section-title">パスタ</h3>
-        </div>
-        <div class="menu-list">
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">自家製タリアテッレ ボロネーゼ</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥1,600</span>
-            </div>
-          </div>
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">たっぷりあさりのボンゴレビアンコ</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥1,800</span>
-            </div>
-          </div>
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">黒トリュフのカルボナーラ</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥2,200</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="menu-category fade-in">
-        <div class="menu-category-header">
-          <h2 class="en-title">Secondo</h2>
-          <h3 class="section-title">メイン</h3>
-        </div>
-        <div class="menu-list">
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">鮮魚のアクアパッツァ</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥2,600</span>
-            </div>
-          </div>
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">仔牛のミラノ風カツレツ</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥2,800</span>
-            </div>
-          </div>
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">黒毛和牛のタリアータ バルサミコソース</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥3,500</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="menu-category fade-in">
-        <div class="menu-category-header">
-          <h2 class="en-title">Dolce</h2>
-          <h3 class="section-title">ドルチェ</h3>
-        </div>
-        <div class="menu-list">
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">季節のフルーツジェラート</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥600</span>
-            </div>
-          </div>
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">なめらかパンナコッタ</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥700</span>
-            </div>
-          </div>
-          <div class="menu-item">
-            <div class="menu-item-info">
-              <h4 class="menu-item-name">特製ティラミス エスプレッソ仕立て</h4>
-              <div class="menu-item-dots"></div>
-              <span class="menu-item-price">¥800</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Courses -->
-  <section class="section course-detail bg-white">
-    <div class="container">
-      <div class="text-center fade-in">
-        <h2 class="en-title">Course</h2>
-        <h3 class="section-title">コース料理</h3>
-      </div>
-      
-      <div class="course-detail-grid">
-        <div class="course-card fade-in">
-          <div class="course-card-header">
-            <h4>Pranzo</h4>
-            <p>ランチコース</p>
-            <div class="course-price">¥ 3,800</div>
-          </div>
-          <div class="course-card-body">
-            <ul>
-              <li>本日の前菜盛り合わせ</li>
-              <li>自家製パン</li>
-              <li>お好みのパスタ（メニューより1品）</li>
-              <li>特製ドルチェ</li>
-              <li>コーヒー または 紅茶</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="course-card fade-in">
-          <div class="course-card-header">
-            <h4>Cena</h4>
-            <p>ディナーコース</p>
-            <div class="course-price">¥ 8,500</div>
-          </div>
-          <div class="course-card-body">
-            <ul>
-              <li>アミューズ</li>
-              <li>冷前菜：鮮魚のカルパッチョ</li>
-              <li>温前菜：フォアグラのソテー</li>
-              <li>自家製タリアテッレ</li>
-              <li>メイン（お肉 または お魚）</li>
-              <li>ドルチェミスト</li>
-              <li>コーヒー または 紅茶</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="course-card fade-in">
-          <div class="course-card-header highlight">
-            <h4>Anniversario</h4>
-            <p>記念日コース</p>
-            <div class="course-price">¥ 12,000</div>
-          </div>
-          <div class="course-card-body">
-            <ul>
-              <li>乾杯スパークリングワイン</li>
-              <li>アミューズ</li>
-              <li>キャビアを添えた冷前菜</li>
-              <li>温前菜</li>
-              <li>オマール海老のパスタ</li>
-              <li>黒毛和牛のビステッカ</li>
-              <li>特製メッセージプレート付きドルチェ</li>
-              <li>コーヒー または 紅茶</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      
-      <div class="text-center" style="margin-top: 4rem;">
-        <a href="reserve.html" class="btn btn-gold">コースをご予約する</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-logo">Trattoria SOLE</div>
-      <div class="footer-info">
-        〒151-0066 東京都渋谷区西原X-X-X<br>
-        TEL: 03-XXXX-XXXX<br>
-        LUNCH: 11:30 - 14:00<br>
-        DINNER: 17:30 - 22:00
-      </div>
-      <ul class="footer-nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="wine.html">Wine</a></li>
-        <li><a href="reserve.html">Reserve</a></li>
-      </ul>
-      <p class="footer-copy">&copy; 2026 Trattoria SOLE. All Rights Reserved.</p>
-    </div>
-  </footer>
-
-  <!-- Floating Reserve Button -->
-  <div class="floating-reserve">
-    <a href="reserve.html" class="btn">Web予約</a>
-  </div>
-
-  <script src="js/main.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>

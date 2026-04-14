@@ -1,199 +1,162 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trattoria SOLE - 代々木上原のイタリアン</title>
-  <meta name="description" content="太陽のように温かい、本場の味を。東京・代々木上原で15年愛されるイタリアンレストラン「Trattoria SOLE」">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trattoria SOLE - 太陽のように温かい、本場の味を。</title>
+    <meta name="description" content="東京・代々木上原のイタリアンレストラン「Trattoria SOLE（トラットリア ソーレ）」。太陽のように温かい本場の味をお届けします。記念日や大切な人とのひとときに。">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header>
+        <div class="logo">
+            <a href="index.html">Trattoria SOLE</a>
+            <p>代々木上原の本格イタリアン</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Top</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="wine.html">Wine</a></li>
+                <li><a href="reserve.html">Reserve</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- Header -->
-  <header class="header">
-    <div class="header-logo"><a href="index.html">Trattoria SOLE</a></div>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=2000&auto=format&fit=crop" alt="Restaurant interior">
+            <div class="hero-content">
+                <h1>Trattoria SOLE</h1>
+                <p>太陽のように温かい、本場の味を。</p>
+            </div>
+        </section>
+
+        <!-- Chef's Story -->
+        <section class="bg-white">
+            <div class="section-title">
+                <h2>Our Story</h2>
+                <p>シェフのこだわり</p>
+            </div>
+            <div class="chef-story">
+                <div class="chef-img">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=1000&auto=format&fit=crop" alt="こだわりのイタリアン">
+                </div>
+                <div class="chef-text">
+                    <h3>本質を追求した、飾らないイタリアン</h3>
+                    <p>「お客様にとって、太陽（SOLE）のように温かく心地よい場所でありたい」<br><br>
+                    創業15年目を迎える当店で腕を振るう松本シェフ。イタリア・トスカーナ州の星付きレストランで培った確かな技術と、現地で学んだ「素材の味を最大限に引き出す」という哲学を大切にしています。<br><br>
+                    厳選された旬の食材と、シェフの温かい人柄が織りなす極上の一皿をお楽しみください。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seasonal Recommendations -->
+        <section class="bg-beige">
+            <div class="section-title">
+                <h2>Seasonal</h2>
+                <p>季節のおすすめ</p>
+            </div>
+            <div class="seasonal-grid">
+                <div class="item-card">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=800&auto=format&fit=crop" alt="Seasonal Pasta">
+                    <div class="item-info">
+                        <h3>冷製トマトとバジルのカペッリーニ</h3>
+                        <p>瑞々しい旬のプラムトマトと、香り高いバジルを惜しみなく使用した爽やかな一品。</p>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=800&auto=format&fit=crop" alt="マルゲリータピザ">
+                    <div class="item-info">
+                        <h3>水牛モッツァレラのマルゲリータ</h3>
+                        <p>石窯で一気に焼き上げる、外はサクッと、中はもっちりとした本場のピッツァ。</p>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=800&auto=format&fit=crop" alt="Seasonal Main">
+                    <div class="item-info">
+                        <h3>特選牛ヒレ肉のロースト トリュフソース</h3>
+                        <p>じっくりと火入れした柔らかなヒレ肉に、芳醇な黒トリュフの香りを纏わせて。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Preview -->
+        <section class="bg-white">
+            <div class="section-title">
+                <h2>Course</h2>
+                <p>コース料理</p>
+            </div>
+            <div class="course-list">
+                <div class="course-item">
+                    <h3>ランチコース</h3>
+                    <div class="price">¥3,800〜</div>
+                </div>
+                <div class="course-item">
+                    <h3>ディナーコース</h3>
+                    <div class="price">¥8,500〜</div>
+                </div>
+                <div class="course-item">
+                    <h3>記念日コース</h3>
+                    <div class="price">¥12,000〜</div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="menu.html" class="btn-reserve-fixed" style="position: static; display: inline-block;">メニュー詳細を見る</a>
+            </div>
+        </section>
+
+        <!-- Voices -->
+        <section class="bg-beige">
+            <div class="section-title">
+                <h2>Voices</h2>
+                <p>お客様の声</p>
+            </div>
+            <div class="voices-grid">
+                <div class="voice-card">
+                    <p>「結婚記念日で利用しました。メッセージプレートの演出や、細かいお気遣いがとても嬉しかったです。お料理も最高でした。」</p>
+                    <p style="margin-top: 1rem; font-weight: bold; text-align: right;">- 40代 ご夫婦</p>
+                </div>
+                <div class="voice-card">
+                    <p>「ワインのペアリングが最高です。お料理一つ一つに合わせてソムリエさんが選んでくれるワインが、本当に美味しかった。」</p>
+                    <p style="margin-top: 1rem; font-weight: bold; text-align: right;">- 30代 女性</p>
+                </div>
+                <div class="voice-card">
+                    <p>「シェフがテーブルまで挨拶に来てくれて、とても温かい雰囲気のお店だなと感じました。また絶対に行きます。」</p>
+                    <p style="margin-top: 1rem; font-weight: bold; text-align: right;">- 50代 男性</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram -->
+        <section class="bg-white">
+            <div class="section-title">
+                <h2>Instagram</h2>
+                <p>@trattoria_sole</p>
+            </div>
+            <div class="insta-grid">
+                <div class="insta-item"><img src="https://images.unsplash.com/photo-1595295333158-4742f28fbd85?q=80&w=400&auto=format&fit=crop" alt="Instagram image 1"></div>
+                <div class="insta-item"><img src="https://images.unsplash.com/photo-1600803907087-f56d462fd26b?q=80&w=400&auto=format&fit=crop" alt="Instagram image 2"></div>
+                <div class="insta-item"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=400&auto=format&fit=crop" alt="Instagram image 3"></div>
+                <div class="insta-item"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=400&auto=format&fit=crop" alt="Instagram image 4"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="footer-logo">Trattoria SOLE</h2>
+            <p>〒151-0066 東京都渋谷区西原X-X-X</p>
+            <p>TEL: 03-XXXX-XXXX</p>
+            <p style="margin-top: 1rem;">Lunch 11:30 - 14:00 (L.O. 13:30)<br>Dinner 17:30 - 22:00 (L.O. 21:00)<br>Close: Monday</p>
+        </div>
+        <p class="copy">&copy; 2026 Trattoria SOLE. All Rights Reserved.</p>
+    </footer>
+
+    <a href="reserve.html" class="btn-reserve-fixed">ご予約はこちら</a>
     
-    <nav class="nav">
-      <ul class="nav-list">
-        <li><a href="index.html" class="nav-link">Home</a></li>
-        <li><a href="menu.html" class="nav-link">Menu</a></li>
-        <li><a href="wine.html" class="nav-link">Wine</a></li>
-        <li><a href="reserve.html" class="nav-link">Reserve</a></li>
-      </ul>
-    </nav>
-    
-    <button class="hamburger" aria-label="Menu">
-      <span class="hamburger-line"></span>
-      <span class="hamburger-line"></span>
-      <span class="hamburger-line"></span>
-    </button>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-content fade-in">
-      <h1 class="hero-copy">太陽のように温かい、本場の味を。</h1>
-      <p class="hero-subcopy">代々木上原で15年。<br>特別な日にふさわしい至福のひととき。</p>
-      <a href="reserve.html" class="btn btn-gold hero-btn">ご予約はこちら</a>
-    </div>
-  </section>
-
-  <!-- Chef & Concept -->
-  <section class="section concept bg-white">
-    <div class="container concept-container">
-      <div class="concept-image fade-in">
-        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?ixauto=format&fit=crop&w=800&q=80" alt="松本シェフ">
-      </div>
-      <div class="concept-text fade-in">
-        <h2 class="en-title">Our Story</h2>
-        <h3 class="section-title">シェフのこだわり</h3>
-        <p class="concept-desc">
-          「イタリアのマンマが作るような、心も体も温まる料理を届けたい。」<br><br>
-          フィレンツェの小さなトラットリアでの修行時代、まかないで食べたパスタの温かさに感動した松本シェフ。<br>
-          帰国後、その感動をそのまま日本の皆様に伝えるべく「SOLE（太陽）」という名を掲げて今年で15年目を迎えました。<br><br>
-          毎日足で探す新鮮な食材と、本場仕込みの技が織りなす一皿で、お客様の大切なひとときを彩ります。
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Seasonal Recommendations -->
-  <section class="section season">
-    <div class="container">
-      <h2 class="en-title">Seasonal</h2>
-      <h3 class="section-title">季節のおすすめ</h3>
-      
-      <div class="recommend-grid">
-        <div class="recommend-item fade-in">
-          <div class="recommend-img">
-            <img src="https://images.unsplash.com/photo-1588013273468-315fd88ea34c?auto=format&fit=crop&w=600&q=80" alt="ペスカトーレ">
-          </div>
-          <h4 class="recommend-title">鮮魚とたっぷりの魚介のペスカトーレ</h4>
-          <p class="recommend-desc">その日に仕入れた新鮮な魚介をふんだんに使用し、素材の旨味を凝縮した当店自慢のパスタ。</p>
-        </div>
-        <div class="recommend-item fade-in" style="transition-delay: 0.2s;">
-          <div class="recommend-img">
-            <img src="https://images.unsplash.com/photo-1608897013039-887f214b985c?auto=format&fit=crop&w=600&q=80" alt="ブララータチーズのカプレーゼ">
-          </div>
-          <h4 class="recommend-title">ブララータチーズのカプレーゼ</h4>
-          <p class="recommend-desc">ナイフを入れた瞬間とろけ出す濃厚なブララータチーズと、甘味の強いフルーツトマトのマリアージュ。</p>
-        </div>
-        <div class="recommend-item fade-in" style="transition-delay: 0.4s;">
-          <div class="recommend-img">
-            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80" alt="黒毛和牛のビステッカ">
-          </div>
-          <h4 class="recommend-title">黒毛和牛のビステッカ</h4>
-          <p class="recommend-desc">厳選した黒毛和牛を絶妙な火入れで焼き上げました。赤ワインと共にお楽しみください。</p>
-        </div>
-      </div>
-      
-      <div class="text-center" style="margin-top: 3rem;">
-        <a href="menu.html" class="btn">グランドメニューを見る</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Course Preview -->
-  <section class="section course bg-white">
-    <div class="container">
-      <h2 class="en-title">Course</h2>
-      <h3 class="section-title">コース料理</h3>
-      
-      <div class="course-list">
-        <div class="course-box fade-in">
-          <h4>Pranzo - ランチコース</h4>
-          <div class="course-price">¥ 3,800<span>(税込)</span></div>
-          <p>前菜盛り合わせ、選べるパスタ、自家製ドルチェ、食後のカフェが付いた優雅なランチ。</p>
-        </div>
-        <div class="course-box fade-in">
-          <h4>Cena - ディナーコース</h4>
-          <div class="course-price">¥ 8,500<span>(税込)</span></div>
-          <p>前菜2品、パスタ、メイン（肉または魚）、ドルチェ。当店の魅力を堪能できるスタンダードコース。</p>
-        </div>
-        <div class="course-box fade-in">
-          <h4>Anniversario - 記念日コース</h4>
-          <div class="course-price">¥ 12,000<span>(税込)</span></div>
-          <p>乾杯スパークリング、特選素材を使用したフルコース。サプライズのメッセージプレート付き。</p>
-        </div>
-      </div>
-      
-      <div class="course-action fade-in">
-        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1000&q=80" alt="ワインと食事" class="course-acc-img">
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section class="section testimonial">
-    <div class="container">
-      <h2 class="en-title">Voices</h2>
-      <h3 class="section-title">お客様の声</h3>
-      
-      <div class="testimonial-grid">
-        <div class="testimonial-item fade-in">
-          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-          <p class="test-text">「結婚記念日で利用しました。メッセージプレートのサプライズも大成功。料理も最高に美味しかったです。」</p>
-          <p class="test-author">- 40代 ご夫婦</p>
-        </div>
-        <div class="testimonial-item fade-in">
-          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
-          <p class="test-text">「ワインのペアリングが最高。ソムリエの方が丁寧に説明してくれて、料理の味が倍増しました。」</p>
-          <p class="test-author">- 30代 男性</p>
-        </div>
-        <div class="testimonial-item fade-in">
-          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-          <p class="test-text">「ランチコースでもボリューム満点。特にボロネーゼは他では味わえない深みがありました。」</p>
-          <p class="test-author">- 50代 女性</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Instagram Area -->
-  <section class="section instagram bg-white">
-    <div class="container">
-      <h2 class="en-title">Instagram</h2>
-      <h3 class="section-title">@trattoria_sole</h3>
-      
-      <div class="insta-grid">
-        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=300&q=80" alt="Instagram1" class="fade-in">
-        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=300&q=80" alt="Instagram2" class="fade-in">
-        <img src="https://images.unsplash.com/photo-1414235077428-338988a2e8c0?auto=format&fit=crop&w=300&q=80" alt="Instagram3" class="fade-in">
-        <img src="https://images.unsplash.com/photo-1563379926898-05f45c514d13?auto=format&fit=crop&w=300&q=80" alt="Instagram4" class="fade-in">
-      </div>
-      
-      <div class="text-center" style="margin-top: 2rem;">
-        <a href="#" class="btn btn-gold">Follow Us</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-logo">Trattoria SOLE</div>
-      <div class="footer-info">
-        〒151-0066 東京都渋谷区西原X-X-X<br>
-        TEL: 03-XXXX-XXXX<br>
-        LUNCH: 11:30 - 14:00<br>
-        DINNER: 17:30 - 22:00
-      </div>
-      <ul class="footer-nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="wine.html">Wine</a></li>
-        <li><a href="reserve.html">Reserve</a></li>
-      </ul>
-      <p class="footer-copy">&copy; 2026 Trattoria SOLE. All Rights Reserved.</p>
-    </div>
-  </footer>
-
-  <!-- Floating Reserve Button -->
-  <div class="floating-reserve">
-    <a href="reserve.html" class="btn">Web予約</a>
-  </div>
-
-  <script src="js/main.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>

@@ -1,234 +1,118 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wine | Trattoria SOLE</title>
-  <meta name="description" content="Trattoria SOLEのワインリスト。イタリア各地から厳選されたワインと至高のペアリングをご提案します。">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine - Trattoria SOLE</title>
+    <meta name="description" content="Trattoria SOLEのワインリスト。専属ソムリエが厳選したイタリアワインと、お料理とのペアリングをご提案します。">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header>
+        <div class="logo">
+            <a href="index.html">Trattoria SOLE</a>
+            <p>代々木上原の本格イタリアン</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Top</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="wine.html">Wine</a></li>
+                <li><a href="reserve.html">Reserve</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- Header -->
-  <header class="header">
-    <div class="header-logo"><a href="index.html">Trattoria SOLE</a></div>
+    <main>
+        <div class="page-header">
+            <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?q=80&w=2000&auto=format&fit=crop" alt="Wine Header">
+            <h1>Wine</h1>
+        </div>
+
+        <section class="bg-beige">
+            <div class="section-title">
+                <h2>Sommelier</h2>
+                <p>ソムリエからのご挨拶</p>
+            </div>
+            
+            <div class="sommelier">
+                <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=800&auto=format&fit=crop" alt="Sommelier">
+                <div class="sommelier-text">
+                    <h3>最高のひとときを、ワインと共に</h3>
+                    <p>当店のワインは、すべてイタリア各地から厳選して取り寄せております。お料理の美味しさを最大限に引き出す一杯をご提案いたします。ワインに詳しくない方でも、どうぞお気軽にお声がけください。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white">
+            <div class="section-title">
+                <h2>Wine List</h2>
+                <p>ワインリスト</p>
+            </div>
+
+            <div class="menu-category">
+                <h3>Red Wine <span>赤ワイン</span></h3>
+                <div class="menu-item"><span class="name">キャンティ・クラシコ (トスカーナ / サンジョヴェーゼ)</span><span class="price">Glass ¥1,200 / Bottle ¥6,000</span></div>
+                <div class="menu-item"><span class="name">バローロ (ピエモンテ / ネッビオーロ)</span><span class="price">Bottle ¥12,000</span></div>
+                <div class="menu-item"><span class="name">アマローネ (ヴェネト / コルヴィーナ)</span><span class="price">Bottle ¥15,000</span></div>
+                <div class="menu-item"><span class="name">モンテプルチアーノ・ダブルッツォ (アブルッツォ)</span><span class="price">Glass ¥900 / Bottle ¥4,500</span></div>
+                <div class="menu-item"><span class="name">ネロ・ダーヴォラ (シチリア)</span><span class="price">Glass ¥1,000 / Bottle ¥5,000</span></div>
+            </div>
+
+            <div class="menu-category">
+                <h3>White Wine <span>白ワイン</span></h3>
+                <div class="menu-item"><span class="name">ガヴィ (ピエモンテ / コルテーゼ)</span><span class="price">Glass ¥1,100 / Bottle ¥5,500</span></div>
+                <div class="menu-item"><span class="name">ソアーヴェ・クラシコ (ヴェネト / ガルガネガ)</span><span class="price">Glass ¥1,000 / Bottle ¥5,000</span></div>
+                <div class="menu-item"><span class="name">ヴェルディッキオ (マルケ)</span><span class="price">Glass ¥900 / Bottle ¥4,500</span></div>
+                <div class="menu-item"><span class="name">フリウラーノ (フリウリ)</span><span class="price">Bottle ¥7,000</span></div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Sparkling <span>スパークリング</span></h3>
+                <div class="menu-item"><span class="name">プロセッコ (ヴェネト)</span><span class="price">Glass ¥900 / Bottle ¥4,500</span></div>
+                <div class="menu-item"><span class="name">フランチャコルタ (ロンバルディア)</span><span class="price">Glass ¥1,500 / Bottle ¥9,000</span></div>
+                <div class="menu-item"><span class="name">ランブルスコ (エミリア・ロマーニャ)</span><span class="price">Bottle ¥4,800</span></div>
+            </div>
+        </section>
+
+        <section class="bg-beige">
+            <div class="section-title">
+                <h2>Pairing</h2>
+                <p>おすすめのペアリング</p>
+            </div>
+            
+            <div class="pairing-grid">
+                <div class="pairing-card">
+                    <h4>キャンティ・クラシコ<br>×<br>和牛のタリアータ</h4>
+                    <hr>
+                    <p>サンジョヴェーゼの豊かな酸味とタンニンが、和牛の旨味と脂の甘さをスッキリと引き締める王道の組み合わせ。</p>
+                </div>
+                <div class="pairing-card">
+                    <h4>ガヴィ<br>×<br>鮮魚のアクアパッツァ</h4>
+                    <hr>
+                    <p>ミネラル感と爽やかな柑橘の香りを持つガヴィが、魚介の濃厚なスープの旨味を一層引き立てます。</p>
+                </div>
+                <div class="pairing-card">
+                    <h4>フランチャコルタ<br>×<br>前菜の盛り合わせ</h4>
+                    <hr>
+                    <p>きめ細かい泡とリッチな果実味が、生ハムの塩気やカプレーゼの爽やかさと見事に調和する至福のスタート。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="footer-logo">Trattoria SOLE</h2>
+            <p>〒151-0066 東京都渋谷区西原X-X-X</p>
+            <p>TEL: 03-XXXX-XXXX</p>
+            <p style="margin-top: 1rem;">Lunch 11:30 - 14:00 (L.O. 13:30)<br>Dinner 17:30 - 22:00 (L.O. 21:00)<br>Close: Monday</p>
+        </div>
+        <p class="copy">&copy; 2026 Trattoria SOLE. All Rights Reserved.</p>
+    </footer>
+
+    <a href="reserve.html" class="btn-reserve-fixed">ご予約はこちら</a>
     
-    <nav class="nav">
-      <ul class="nav-list">
-        <li><a href="index.html" class="nav-link">Home</a></li>
-        <li><a href="menu.html" class="nav-link">Menu</a></li>
-        <li><a href="wine.html" class="nav-link">Wine</a></li>
-        <li><a href="reserve.html" class="nav-link">Reserve</a></li>
-      </ul>
-    </nav>
-    
-    <button class="hamburger" aria-label="Menu">
-      <span class="hamburger-line"></span>
-      <span class="hamburger-line"></span>
-      <span class="hamburger-line"></span>
-    </button>
-  </header>
-
-  <!-- Page Header -->
-  <div class="page-header" style="background-image: url('https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=1920&q=80');">
-    <div class="page-header-content fade-in">
-      <h1 class="page-title">Wine</h1>
-      <p class="page-subtitle">ワイン</p>
-    </div>
-  </div>
-
-  <!-- Sommelier Concept -->
-  <section class="section concept bg-white">
-    <div class="container concept-container">
-      <div class="concept-text fade-in">
-        <h2 class="en-title">Sommelier</h2>
-        <h3 class="section-title">ソムリエのご紹介</h3>
-        <p class="concept-desc">
-          <strong>鈴木 直人 (Naoto Suzuki)</strong><br><br>
-          「美味しい料理には、必ず素晴らしいワインの存在があります。お客様の好みやその日の気分、ご注文いただいたお料理に合わせて、最高の一杯をご提案させていただきます。ワイン選びに迷われた際は、どうぞお気軽にお声掛けください。」
-        </p>
-      </div>
-      <div class="concept-image fade-in">
-        <img src="https://images.unsplash.com/photo-1555597408-26bc8e548a46?ixauto=format&fit=crop&w=800&q=80" alt="ソムリエ">
-      </div>
-    </div>
-  </section>
-
-  <!-- Pairing -->
-  <section class="section pairing">
-    <div class="container">
-      <h2 class="en-title">Pairing</h2>
-      <h3 class="section-title">おすすめのペアリング</h3>
-      
-      <div class="pairing-grid">
-        <div class="pairing-item fade-in">
-          <img src="https://images.unsplash.com/photo-1608897013039-887f214b985c?auto=format&fit=crop&w=600&q=80" alt="ペアリング1">
-          <div class="pairing-content">
-            <h4>Appetizer × White Wine</h4>
-            <p><strong>カプレーゼ × フランチャコルタ</strong></p>
-            <p class="pairing-desc">ブララータチーズのクリーミーさに、きめ細やかな泡のスパークリングが爽やかにマッチします。</p>
-          </div>
-        </div>
-        <div class="pairing-item fade-in" style="transition-delay: 0.2s;">
-          <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=600&q=80" alt="ペアリング2">
-          <div class="pairing-content">
-            <h4>Pasta × Red Wine</h4>
-            <p><strong>ボロネーゼ × キャンティ・クラシコ</strong></p>
-            <p class="pairing-desc">お肉の旨味が詰まったボロネーゼソースを、サンジョヴェーゼの適度な酸味と果実味が引き立てます。</p>
-          </div>
-        </div>
-        <div class="pairing-item fade-in" style="transition-delay: 0.4s;">
-          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80" alt="ペアリング3">
-          <div class="pairing-content">
-            <h4>Meat × Full Body</h4>
-            <p><strong>和牛のビステッカ × バローロ</strong></p>
-            <p class="pairing-desc">「ワインの王様」バローロの重厚なタンニンと複雑な香りが、上質な和牛の脂身を最高の余韻に変えます。</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Wine List -->
-  <section class="section winelist bg-white">
-    <div class="container">
-      <div class="text-center fade-in">
-        <h2 class="en-title">Wine List</h2>
-        <h3 class="section-title">ワインリスト</h3>
-        <p style="margin-bottom: 3rem;">グラス / ボトルでのご用意がございます。<br>記載のワインは一部です。他にも多数取り揃えております。</p>
-      </div>
-
-      <div class="wine-category fade-in">
-        <h4 class="wine-category-title">Spumante (スパークリング)</h4>
-        <div class="wine-list">
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>プロセッコ・ディ・ヴァルドッビアーデネ</h5>
-              <div class="wine-price">G: ¥900 / B: ¥4,500</div>
-            </div>
-            <p class="wine-item-desc">産地：ヴェネト州 / 品種：グレーラ他<br>青リンゴや洋梨の爽やかな香り。食前酒に最適です。</p>
-          </div>
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>フランチャコルタ・アルマ・キュヴェ・ブリュット</h5>
-              <div class="wine-price">G: ¥1,200 / B: ¥6,500</div>
-            </div>
-            <p class="wine-item-desc">産地：ロンバルディア州 / 品種：シャルドネ主体<br>きめ細やかな泡と熟成感のある複雑な香り。</p>
-          </div>
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>フェッラーリ・マキシマム・ロゼ</h5>
-              <div class="wine-price">B: ¥8,000</div>
-            </div>
-            <p class="wine-item-desc">産地：トレンティーノ＝アルト・アディジェ州 / 品種：ピノ・ネロ主体<br>ベリー系の果実味と美しい酸が特徴のエレガントなロゼ。</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="wine-category fade-in">
-        <h4 class="wine-category-title">Vino Bianco (白ワイン)</h4>
-        <div class="wine-list">
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>ピノ・グリージョ</h5>
-              <div class="wine-price">G: ¥900 / B: ¥4,800</div>
-            </div>
-            <p class="wine-item-desc">産地：フリウリ州 / 品種：ピノ・グリージョ<br>フレッシュでクリーンな果実味。前菜全般に合います。</p>
-          </div>
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>ソアーヴェ・クラシコ</h5>
-              <div class="wine-price">G: ¥1,100 / B: ¥5,500</div>
-            </div>
-            <p class="wine-item-desc">産地：ヴェネト州 / 品種：ガルガネーガ<br>白い花やアーモンドの香り。厚みのあるミネラル感。</p>
-          </div>
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>ガヴィ・デル・コムーネ・ディ・ガヴィ</h5>
-              <div class="wine-price">G: ¥1,300 / B: ¥6,800</div>
-            </div>
-            <p class="wine-item-desc">産地：ピエモンテ州 / 品種：コルテーゼ<br>キレのある酸味と豊かなミネラル。魚介料理に最適。</p>
-          </div>
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>チェルヴァロ・デッラ・サラ</h5>
-              <div class="wine-price">B: ¥12,000</div>
-            </div>
-            <p class="wine-item-desc">産地：ウンブリア州 / 品種：シャルドネ主体<br>イタリア白ワインの最高峰の一つ。リッチで樽香が効いたふくよかな味わい。</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="wine-category fade-in">
-        <h4 class="wine-category-title">Vino Rosso (赤ワイン)</h4>
-        <div class="wine-list">
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>キャンティ・クラシコ</h5>
-              <div class="wine-price">G: ¥1,000 / B: ¥5,200</div>
-            </div>
-            <p class="wine-item-desc">産地：トスカーナ州 / 品種：サンジョヴェーゼ主体<br>プラムやチェリーの明るい果実味と心地よい酸。</p>
-          </div>
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>バルベーラ・ダルバ</h5>
-              <div class="wine-price">G: ¥1,200 / B: ¥6,000</div>
-            </div>
-            <p class="wine-item-desc">産地：ピエモンテ州 / 品種：バルベーラ<br>豊かな果実味としなやかな酸。トマトソース系のパスタに合います。</p>
-          </div>
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>アマローネ・デッラ・ヴァルポリチェッラ</h5>
-              <div class="wine-price">G: ¥1,800 / B: ¥11,000</div>
-            </div>
-            <p class="wine-item-desc">産地：ヴェネト州 / 品種：コルヴィーナ他 (陰干し)<br>レーズンやチョコレートのような凝縮された甘美な香り。</p>
-          </div>
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>ブルネッロ・ディ・モンタルチーノ</h5>
-              <div class="wine-price">B: ¥14,000</div>
-            </div>
-            <p class="wine-item-desc">産地：トスカーナ州 / 品種：サンジョヴェーゼ・グロッソ<br>エレガントで力強い長熟ワイン。赤身肉との相性抜群。</p>
-          </div>
-          <div class="wine-item">
-            <div class="wine-item-header">
-              <h5>バローロ</h5>
-              <div class="wine-price">B: ¥18,000</div>
-            </div>
-            <p class="wine-item-desc">産地：ピエモンテ州 / 品種：ネッビオーロ<br>「ワインの王様」と称される逸品。薔薇やトリュフの複雑な香り。</p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-logo">Trattoria SOLE</div>
-      <div class="footer-info">
-        〒151-0066 東京都渋谷区西原X-X-X<br>
-        TEL: 03-XXXX-XXXX<br>
-        LUNCH: 11:30 - 14:00<br>
-        DINNER: 17:30 - 22:00
-      </div>
-      <ul class="footer-nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="wine.html">Wine</a></li>
-        <li><a href="reserve.html">Reserve</a></li>
-      </ul>
-      <p class="footer-copy">&copy; 2026 Trattoria SOLE. All Rights Reserved.</p>
-    </div>
-  </footer>
-
-  <!-- Floating Reserve Button -->
-  <div class="floating-reserve">
-    <a href="reserve.html" class="btn">Web予約</a>
-  </div>
-
-  <script src="js/main.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
