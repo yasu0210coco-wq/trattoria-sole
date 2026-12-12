@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             if (isValid) {
-                alert('ご予約リクエストを送信しました。\n店舗からの確認連絡をもって、ご予約確定となります。\nご来店を心よりお待ちしております。');
+                alert('デモ入力を確認しました。実際の予約や送信は行っていません。');
                 form.reset();
             } else {
                 // Scroll to the first error
